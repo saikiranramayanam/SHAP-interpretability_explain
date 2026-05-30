@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Model Files
+models/*.joblib
+models/*.pkl
+models/*.pt
+
+# Large Data Files
+data/raw/
+data/processed/
+
+# Results Generated During Runtime
+results/*.json
+
+# Docker
+*.tar
+
+# Temporary Files
+temp/
+tmp/

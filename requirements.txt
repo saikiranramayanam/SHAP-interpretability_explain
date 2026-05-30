@@ -1,0 +1,10 @@
+numpy<2
+pandas
+scikit-learn
+scikit-surprise
+shap
+joblib
+tqdm
+python-dotenv
+scipy
+numba

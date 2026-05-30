@@ -1,0 +1,28 @@
+version: '3.9'
+
+services:
+
+  recommender-system:
+
+    build: .
+
+    container_name: explainable_recommender
+
+    volumes:
+      - .:/app
+
+    working_dir: /app
+
+    command: >
+      sh -c "
+      python src/prepare_data.py &&
+      python src/train_model.py &&
+      python src/generate_explanation.py &&
+      python src/evaluate_explanations.py
+      "
+
+    healthcheck:
+      test: ["CMD", "python", "--version"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
